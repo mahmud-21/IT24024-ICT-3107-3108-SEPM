@@ -17,5 +17,6 @@ Without it, the annotation gets the default retention, CLASS, which means the co
 It is powerful because it lets reflection read and write private fields and call private methods or constructors, which is what lets the framework inject values without needing setters. It is risky because it bypasses encapsulation: code can break class invariants, change state that the author meant to protect, and depend on private implementation details that may change. It can also be a security problem if untrusted code uses it to reach sensitive data, and in newer Java versions the module system can block it (InaccessibleObjectException).
 
 # The Zip File of the code : https://github.com/mahmud-21/IT24024-ICT-3107-3108-SEPM/blob/main/27-11-2026(Friday)/IT24024_CampusBoot.zip
+# The output of the code 
 # <img width="867" height="300" alt="image" src="https://github.com/user-attachments/assets/795b28ee-2e91-49ee-9b72-c3d715feab06" />
 
