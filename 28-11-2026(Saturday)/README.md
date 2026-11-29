@@ -102,3 +102,4 @@ Observer is a **behavioural pattern** that sets up a one-to-many dependency. Obs
 ### Information Presentation
 
 Use a limited set of colours consistently to support tasks and show status changes. Pair important colours with text or icons so users can understand the message even if they cannot distinguish the colours.
+# The link of the website of UML diagram : https://mahmud-21.github.io/uml/
