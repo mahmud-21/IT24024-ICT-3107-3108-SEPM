@@ -1,5 +1,6 @@
-GitHub Repo: https://github.com/mahmud-21/IT24024-ICT-3107-3108-SEPM/tree/main/07-12-2026(Monday))
-
+*** GitHub Repo: https://github.com/mahmud-21/IT24024-ICT-3107-3108-SEPM/tree/main/07-12-2026(Monday))
+### Name : Md Mahmudur Rahman
+### Id : IT24024
 # Spring Boot Cognitive Skills Assessment – Solutions
 
 Topics: Framework, JPA, Annotation, Dependency Injection, IoC, JDBC, REST API
