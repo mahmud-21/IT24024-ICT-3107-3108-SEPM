@@ -1,4 +1,4 @@
-**GitHub repository:** <https://github.com/YOUR-USERNAME/YOUR-REPOSITORY>
+**GitHub repository:** https://github.com/mahmud-21/IT24024-ICT-3107-3108-SEPM/tree/main/07-12-2026(Monday)
 
 # Spring Boot Cognitive Skills Assessment
 
